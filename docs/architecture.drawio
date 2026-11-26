@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="7vZUpaGckklpmSOhpHTM">
+    <mxGraphModel dx="1314" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-1" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IrN5cD2sQB8SjJlZ7R5H-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-2" parent="1" style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=19;verticalAlign=top;align=center;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Порция данных&lt;div&gt;(CSV за месяц)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="71" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-3" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="IrN5cD2sQB8SjJlZ7R5H-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Прием и проверка качества данных" vertex="1">
+          <mxGeometry height="60" width="120" x="267" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-5" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="IrN5cD2sQB8SjJlZ7R5H-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Подготовка данных и признаков" vertex="1">
+          <mxGeometry height="60" width="120" x="443" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-7" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="IrN5cD2sQB8SjJlZ7R5H-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-8" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="IrN5cD2sQB8SjJlZ7R5H-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="ML-модуль&lt;div&gt;(модель оценки риска)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="617" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Расчет ключевых показателей" vertex="1">
+          <mxGeometry height="60" width="120" x="617" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-11" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="IrN5cD2sQB8SjJlZ7R5H-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-12" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;" value="Хранилище&lt;div&gt;(SQLite&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="100" x="417" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-13" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="IrN5cD2sQB8SjJlZ7R5H-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-14" connectable="0" parent="IrN5cD2sQB8SjJlZ7R5H-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="показатели" vertex="1">
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-15" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="IrN5cD2sQB8SjJlZ7R5H-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-16" connectable="0" parent="IrN5cD2sQB8SjJlZ7R5H-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="вероятности дефолта" vertex="1">
+          <mxGeometry relative="1" x="0.032" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-17" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="IrN5cD2sQB8SjJlZ7R5H-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-18" connectable="0" parent="IrN5cD2sQB8SjJlZ7R5H-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="исходные данные" vertex="1">
+          <mxGeometry relative="1" x="0.28" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-19" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="IrN5cD2sQB8SjJlZ7R5H-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="API&lt;div&gt;(оценка риска по заявке)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="617" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;" value="Система рассмотрения кредитных заявок" vertex="1">
+          <mxGeometry height="60" width="120" x="617" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Панель показателей" vertex="1">
+          <mxGeometry height="60" width="120" x="407" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-23" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Кредитный аналитик" vertex="1">
+          <mxGeometry height="60" width="30" x="452" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="IrN5cD2sQB8SjJlZ7R5H-24" edge="1" parent="1" source="IrN5cD2sQB8SjJlZ7R5H-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="IrN5cD2sQB8SjJlZ7R5H-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
