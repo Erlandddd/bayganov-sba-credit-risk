@@ -1,0 +1,200 @@
+<mxfile host="app.diagrams.net" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36">
+  <diagram id="13e1069c-82ec-6db2-03f1-153e76fe0fe0" name="Страница-1">
+    <mxGraphModel dx="1110" dy="505" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="&lt;b&gt;alt&lt;/b&gt;" vertex="1">
+          <mxGeometry height="395" width="770" x="125" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-12" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-5" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=1;" target="8g4L4KYh1nMGkpOmHhRC-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="245.50000000000023" y="191" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-13" connectable="0" parent="8g4L4KYh1nMGkpOmHhRC-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1: process_batch(batch.csv)" vertex="1">
+          <mxGeometry relative="1" x="-0.3413" y="-1" as="geometry">
+            <mxPoint x="17" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Специалист&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="662" width="20" x="173" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-14" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=1;" target="8g4L4KYh1nMGkpOmHhRC-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375.5000000000002" y="217" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-15" connectable="0" parent="8g4L4KYh1nMGkpOmHhRC-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2: check_quality(порция)" vertex="1">
+          <mxGeometry relative="1" x="0.3717" y="1" as="geometry">
+            <mxPoint x="-23" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-23" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" target="8g4L4KYh1nMGkpOmHhRC-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="274.22" y="333.59" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-24" connectable="0" parent="8g4L4KYh1nMGkpOmHhRC-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5: порция отклонена, причина" vertex="1">
+          <mxGeometry relative="1" x="0.3638" y="-2" as="geometry">
+            <mxPoint x="25" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Сценарий обновления" vertex="1">
+          <mxGeometry height="662" width="100" x="259" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-16" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-9" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="8g4L4KYh1nMGkpOmHhRC-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="406.09" y="244.95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-17" connectable="0" parent="8g4L4KYh1nMGkpOmHhRC-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3: отчет о проверке" vertex="1">
+          <mxGeometry relative="1" x="0.419" y="2" as="geometry">
+            <mxPoint x="26" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Проверка качества" vertex="1">
+          <mxGeometry height="659" width="100" x="387" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-28" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-10" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=block;startFill=1;endArrow=none;endFill=0;" target="8g4L4KYh1nMGkpOmHhRC-8" value="">
+          <mxGeometry relative="1" x="-0.4829" as="geometry">
+            <Array as="points">
+              <mxPoint x="517.98" y="431" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-29" connectable="0" parent="8g4L4KYh1nMGkpOmHhRC-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7: predict_proba(порция)" vertex="1">
+          <mxGeometry relative="1" x="0.2927" y="-1" as="geometry">
+            <mxPoint x="31" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ML-модуль" vertex="1">
+          <mxGeometry height="662" width="100" x="522" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-11" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Панель показателей" vertex="1">
+          <mxGeometry height="665" width="100" x="778" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[есть нарушения блокирующих проверок]" vertex="1">
+          <mxGeometry height="30" width="261" x="178.5" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-21" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;">
+          <mxGeometry relative="1" x="-0.1151" as="geometry">
+            <mxPoint x="705.52" y="776.93" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-19" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Хранилище" vertex="1">
+          <mxGeometry height="61" width="106" x="653" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-22" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="4: записать в журнал (rejected)">
+          <mxGeometry relative="1" width="80" x="-0.0265" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="626" y="305" />
+            </Array>
+            <mxPoint x="586" y="305" as="sourcePoint" />
+            <mxPoint x="707.08" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-25" parent="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="8" width="770" x="125" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[проверки пройдены]" vertex="1">
+          <mxGeometry height="30" width="261" x="68" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-27" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6: сохранить исходные данные">
+          <mxGeometry relative="1" width="80" x="-0.1014" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="494" y="391" />
+            </Array>
+            <mxPoint x="454" y="391" as="sourcePoint" />
+            <mxPoint x="705.93" y="391" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-30" edge="1" parent="1" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="8: вероятности дефолта">
+          <mxGeometry relative="1" width="160" x="0.0038" y="-8" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="568.5" y="464.9999999999999" as="sourcePoint" />
+            <mxPoint x="305.5" y="464.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-31" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9: сохранить прогнозы">
+          <mxGeometry relative="1" width="80" x="-0.0131" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="442.25" y="496" />
+            </Array>
+            <mxPoint x="496" y="496" as="sourcePoint" />
+            <mxPoint x="706.61" y="496" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-33" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8g4L4KYh1nMGkpOmHhRC-8" value="10: рассчитать показатели">
+          <mxGeometry relative="1" width="80" x="0.1876" y="75" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="338.5" y="517" />
+              <mxPoint x="338.5" y="547" />
+            </Array>
+            <mxPoint x="350.5" y="517" as="sourcePoint" />
+            <mxPoint x="430.5" y="517" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-34" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="11: добавить в историю показателей">
+          <mxGeometry relative="1" width="80" x="0.0478" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="462" y="572" />
+            </Array>
+            <mxPoint x="535.5" y="572" as="sourcePoint" />
+            <mxPoint x="706.73" y="572" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-35" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="12: записать в журнал(ok)">
+          <mxGeometry relative="1" width="80" x="-0.0163" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="498" y="598" as="sourcePoint" />
+            <mxPoint x="707.53" y="598" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;dashed=1;" target="8g4L4KYh1nMGkpOmHhRC-5" value="13: показатели порции">
+          <mxGeometry relative="1" width="80" x="0.4802" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.14" y="628" />
+            </Array>
+            <mxPoint x="203" y="628" as="sourcePoint" />
+            <mxPoint x="283" y="628" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-39" edge="1" parent="1" source="8g4L4KYh1nMGkpOmHhRC-11" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="14: прочитать историю показателей">
+          <mxGeometry relative="1" width="80" x="0.0458" y="-3" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="721.9649999999999" y="681" />
+            </Array>
+            <mxPoint x="738" y="681" as="sourcePoint" />
+            <mxPoint x="705.93" y="681" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8g4L4KYh1nMGkpOmHhRC-40" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8g4L4KYh1nMGkpOmHhRC-11" value="15: значения и динамика">
+          <mxGeometry relative="1" x="0.0919" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="743.5" y="710.33" />
+            </Array>
+            <mxPoint x="706" y="710.33" as="sourcePoint" />
+            <mxPoint x="781" y="694" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

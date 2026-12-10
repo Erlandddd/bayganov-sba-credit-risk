@@ -14,8 +14,10 @@ venv/
 .vscode/
 
 # Data
-data/raw/*
-!data/raw/.gitkeep
+data/*
+data/**/*
+!data/*/
+!data/**/.gitkeep
 
 # OS
 .DS_Store
