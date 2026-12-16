@@ -1,0 +1,17 @@
+{
+    "version": "v1",
+    "data": "SBA National, историческая выборка, хронологическое разделение, train 80%",
+    "algorithm": "GradientBoostingClassifier",
+    "parameters": {
+        "n_estimators": 100,
+        "learning_rate": 0.2,
+        "max_depth": 4,
+        "random_state": 42
+    },
+    "cv_roc_auc": 0.946,
+    "cv_roc_auc_std": 0.017,
+    "cv_pr_auc": 0.641,
+    "cv_brier": 0.045,
+    "cv_precision": 0.735,
+    "cv_recall": 0.448
+}
