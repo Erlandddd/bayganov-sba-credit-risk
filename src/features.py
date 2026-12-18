@@ -24,6 +24,7 @@ CAT_COLS = ["NewExist", "UrbanRural", "RevLineCr", "LowDoc", "Industry", "IsFran
 # Очистка данных
 def clean(df):
     df = df.copy()
+    print("\n Предочистка\n")
     print(f"Исходное количество записей: {len(df):,}")
 
     # Удаляем записи без целевой переменной
@@ -140,7 +141,7 @@ def make_pipeline(model):
     # Обработка категориальных признаков
     categorical = Pipeline([
         ("impute", SimpleImputer(strategy="most_frequent")),
-        ("encode", OneHotEncoder(handle_unknown="ignore"))
+        ("encode", OneHotEncoder(handle_unknown="ignore", sparse_output=False))
     ])
     # Объединение преобразований
     prep = ColumnTransformer([
