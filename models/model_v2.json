@@ -1,0 +1,17 @@
+{
+    "version": "v2",
+    "algorithm": "GradientBoostingClassifier",
+    "parameters": {
+        "n_estimators": 100,
+        "learning_rate": 0.2,
+        "max_depth": 4,
+        "random_state": 42
+    },
+    "train_rows": 711308,
+    "test_rows": 177828,
+    "roc_auc": 0.9434533943813382,
+    "pr_auc": 0.866004775215176,
+    "baseline_v1_roc_auc": 0.9352484591340744,
+    "baseline_v1_pr_auc": 0.8356188150070064,
+    "approved_for_production": true
+}

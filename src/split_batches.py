@@ -62,7 +62,7 @@ for i in range(1, 5):
     print(f"Порция {i}: {len(batch)} записей")
 
 # Итоговая информация
-print("\nДата разделения:", split_date)
+print("\n Дата разделения:", split_date)
 print("Исходная часть:", len(history))
 print("Новые данные:", len(new_data))
-print("Всего записей:", len(history) + len(new_data))
+print("Записей:", len(history) + len(new_data))
